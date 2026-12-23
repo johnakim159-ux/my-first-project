@@ -6,13 +6,14 @@
 <style>
     * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
   body { background:#eef2f5; color:#0a1931; }
-  .topbar { background:white; display:flex; align-items:center; justify-content:space-between; padding:12px 16px; position:sticky; top:0; }
+  .topbar { background:white; display:flex; align-items:center; justify-content:space-between; padding:12px 16px; position:sticky; top:0; box-shadow:0 1px 8px rgba(0,0,0,0.06); }
   .topbar img { width:42px; height:42px; border-radius:50%; object-fit:cover; }
   .logo-text { font-weight:800; font-size:18px; margin-left:8px; }
   .logo-left { display:flex; align-items:center; }
-  .signup { background:#1e7bff; color:white; border:none; padding:9px 18px; border-radius:20px; font-weight:bold; font-size:14px; }
-  .menu { font-size:22px; margin-right:12px; }
-  .hero { padding:22px 18px; }
+  .nav-links { display:flex; align-items:center; gap:18px; font-size:14px; font-weight:600; }
+  .nav-links span { cursor:pointer; }
+  .signup { background:#1e7bff; color:white; border:none; padding:9px 18px; border-radius:20px; font-weight:bold; font-size:14px; cursor:pointer; }
+  .hero { padding:22px 18px; max-width:800px; margin:0 auto; }
   .hero h1 { font-size:38px; line-height:1.1; font-weight:900; color:#0a1931; }
   .stats { display:flex; gap:30px; margin:18px 0; }
   .stats b { font-size:32px; display:block; }
@@ -21,10 +22,11 @@
   .search-box { background:white; display:flex; padding:6px; border-radius:30px; margin-top:16px; box-shadow:0 2px 10px rgba(0,0,0,0.08); }
   .search-box input { flex:1; border:none; outline:none; padding:12px; font-size:15px; border-radius:30px; }
   .search-box button { background:#1e7bff; color:white; border:none; padding:12px 22px; border-radius:25px; font-weight:bold; }
-  .card { background:white; margin:18px; padding:20px; border-radius:16px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+  .card { background:white; margin:18px auto; padding:20px; border-radius:16px; box-shadow:0 2px 10px rgba(0,0,0,0.05); max-width:800px; }
   .card h2 { font-size:22px; margin-bottom:12px; }
   .step { display:flex; gap:12px; margin:12px 0; align-items:center; }
   .num { background:#1e7bff; color:white; width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; }
+  @media (max-width:600px){ .nav-links span{ display:none; } .hero h1{ font-size:32px; } }
 </style>
 </head>
 <body>
@@ -34,9 +36,12 @@
     <img src="background.jpg">
     <span class="logo-text">AJTrades</span>
   </div>
-  <div>
-    <span class="menu">☰</span>
-    <a href="https://register.hfm.com/ke/en/new-live-account?raf_id=R149461" style="text-decoration:none;"><button class="signup">Join Now</button></a>
+  <div class="nav-links">
+    <span>Home</span>
+    <span>Signals</span>
+    <span>About</span>
+    <span>Contact</span>
+    <a href="https://register.hfm.com/ke/en/new-live-account?raf_id=R149461" style="text-decoration:none;"><button class="signup">Get Started</button></a>
   </div>
 </div>
 
@@ -61,7 +66,7 @@
     <div style="background:#1e7bff; color:white; text-align:center; padding:14px; border-radius:12px; font-weight:bold; margin-bottom:8px;">Create HFM Account - Start Here</div>
   </a>
   <p style="font-size:12px; color:#777; text-align:center; margin-bottom:14px;">Create your account through my link to unlock VIP Gold signals</p>
-  <div class="step"><div class="num">1</div><div>Click Join Now and create your HFM account</div></div>
+  <div class="step"><div class="num">1</div><div>Click Get Started and create your HFM account</div></div>
   <div class="step"><div class="num">2</div><div>Get daily Gold signals + analysis</div></div>
   <div class="step"><div class="num">3</div><div>Follow entry, SL & TP - trade with discipline</div></div>
 </div>
