@@ -4,57 +4,56 @@
 <title>AJTrades - XAUUSD Gold</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body { background:linear-gradient(180deg,#000000,#0d0d0d,#1a1500); color:white; font-family:Arial; text-align:center; padding:15px; margin:0; }
-h1 { color:#FFD700; font-size:42px; margin-bottom:5px; text-shadow:0 0 15px #FFD700; letter-spacing:2px; }
+body { background:#000000; color:white; font-family:Arial; text-align:center; padding:15px; margin:0; position:relative; overflow-x:hidden; }
+body::before { content:"🐂 🐻 🐂 🐻 🐂 🐻"; position:fixed; top:0; left:0; width:100%; height:100%; font-size:120px; opacity:0.06; z-index:0; line-height:180px; word-spacing:60px; pointer-events:none; }
+h1 { color:#FFD700; font-size:44px; margin-bottom:5px; text-shadow:0 0 15px #FFD700; position:relative; z-index:1; }
 h2 { color:#FFD700; }
-.logo { width:170px; height:170px; border-radius:50%; border:5px solid #FFD700; object-fit:cover; box-shadow:0 0 30px #FFD700, 0 0 60px #FFA500; margin-top:10px; }
-.box { background:linear-gradient(135deg,#1a1a1a,#222222); padding:20px; border-radius:15px; margin:15px auto; max-width:600px; border:1px solid #FFD700; }
-.live { color:#00FF88; font-weight:bold; font-size:17px; background:#002b1a; padding:8px 15px; border-radius:20px; display:inline-block; }
-.btn { display:inline-block; background:linear-gradient(135deg,#25D366,#128C7E); color:white; padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:18px; margin:10px; }
-.btn-gold { background:linear-gradient(135deg,#FFD700,#FFA500); color:black; }
-.chart { background:white; border-radius:15px; overflow:hidden; margin:15px auto; max-width:700px; border:2px solid #FFD700; }
-.phone { font-size:19px; font-weight:bold; color:#FFD700; background:#1a1500; padding:10px; border-radius:10px; display:inline-block; }
-.tag { color:#ccc; font-size:15px; }
-.plan { color:#00FF88; font-weight:bold; }
-.footer { color:#888; font-size:13px; margin-top:20px; }
+.logo { width:170px; height:170px; border-radius:50%; border:5px solid #FFD700; object-fit:cover; box-shadow:0 0 30px #FFD700; margin-top:10px; position:relative; z-index:1; }
+.box { background:rgba(26,26,26,0.95); padding:20px; border-radius:15px; margin:15px auto; max-width:600px; border:1px solid #FFD700; position:relative; z-index:1; }
+.live { color:#00FF88; font-weight:bold; background:#002b1a; padding:8px 15px; border-radius:20px; display:inline-block; position:relative; z-index:1; }
+.btn { display:inline-block; background:#25D366; color:white; padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:18px; margin:10px; position:relative; z-index:1; }
+.btn-gold { background:#FFD700; color:black; }
+.chart { background:white; border-radius:15px; overflow:hidden; margin:15px auto; max-width:700px; border:2px solid #FFD700; position:relative; z-index:1; }
+.phone { font-size:19px; font-weight:bold; color:#FFD700; position:relative; z-index:1; }
+.chat { max-width:600px; margin:15px auto; text-align:left; position:relative; z-index:1; }
+.bull-msg { background:#002b1a; border:1px solid #00FF88; padding:12px 15px; border-radius:15px 15px 15px 0; margin:10px 40px 10px 0; }
+.bear-msg { background:#2b0000; border:1px solid #FF4444; padding:12px 15px; border-radius:15px 15px 0 15px; margin:10px 0 10px 40px; text-align:right; }
+.bull-name { color:#00FF88; font-weight:bold; font-size:13px; }
+.bear-name { color:#FF4444; font-weight:bold; font-size:13px; }
+.battle { font-size:50px; margin:10px 0; position:relative; z-index:1; }
+.vs { background:#FFD700; color:black; font-weight:bold; padding:5px 15px; border-radius:20px; font-size:18px; }
 </style>
 </head>
 <body>
 <img class="logo" src="WhatsApp Image 2026-12-23 at 10.09.10.jpeg" alt="AJTrades">
 <h1>AJTrades</h1>
-<p class="tag">✨ Premium Gold Trader | XAUUSD Specialist | Nairobi, Kenya ✨</p>
-<p class="phone">📱 WhatsApp: +254 707 675 299</p><br><br>
+<p>✨ Premium Gold Trader | XAUUSD | Nairobi, Kenya ✨</p>
+<p class="phone">📱 WhatsApp: +254 707 675 299</p><br>
 <span class="live">● LIVE NOW - London & New York Session</span>
+
 <div class="box">
-<h2>📈 Live Gold Chart - XAUUSD</h2>
-<p class="tag">Watch the chart, wait for my setup. No FOMO.</p>
+<h2>🐂 VS 🐻 BULL vs BEAR</h2>
+<div class="battle">🐂 <span class="vs">VS</span> 🐻</div>
+<p>Who wins today? Follow the plan, not the emotions!</p>
+<p style="color:#00FF88;font-weight:bold">🐂 BULLS want price UP &nbsp; | &nbsp; 🐻 BEARS want price DOWN</p>
 </div>
-<div class="chart">
-<div class="tradingview-widget-container">
-<div id="tradingview_chart"></div>
-<script src="https://s3.tradingview.com/tv.js"></script>
-<script>
-new TradingView.widget({
-"width":"100%","height":400,
-"symbol":"OANDA:XAUUSD",
-"interval":"15","timezone":"Africa/Nairobi",
-"theme":"dark","style":"1",
-"locale":"en","toolbar_bg":"#f1f3f6",
-"enable_publishing":false,"hide_side_toolbar":false,
-"allow_symbol_change":true,"container_id":"tradingview_chart"
-});
-</script>
-</div>
-</div>
+
 <div class="box">
-<h2>🎯 Today's Plan</h2>
-<p>Wait for London Session. Buy only if price is above support. Sell only if price is below resistance.</p>
-<p class="plan">Risk: 1% per trade. No revenge trading. Discipline = Profit.</p>
+<h2>💬 Trading Chat - Live Room</h2>
+<div class="chat">
+<div class="bull-msg"><span class="bull-name">🐂 BULL - AJ</span><br>Gold is holding above support! I am buying! To the moon 🚀📈</div>
+<div class="bear-msg"><span class="bear-name">🐻 BEAR - Market</span><br>Not so fast! Wait for pullback first. Don't FOMO! 📉</div>
+<div class="bull-msg"><span class="bull-name">🐂 BULL - AJ</span><br>Discipline wins. 1% risk only. London session is ours! 💰</div>
+<div class="bear-msg"><span class="bear-name">🐻 BEAR - Market</span><br>Okay you win today... but I will be back tomorrow 😤</div>
 </div>
-<a class="btn" href="https://wa.me/254707675299?text=Hi%20AJ%2C%20I%20want%20to%20join%20your%20Gold%20signals">💬 Chat on WhatsApp - 0707 675 299</a>
-<br>
+</div>
+
+<div class="box"><h2>📈 Live Gold Chart - XAUUSD</h2><p>Watch the chart, wait for my setup. No FOMO.</p></div>
+<div class="chart"><div class="tradingview-widget-container"><div id="tradingview_chart"></div><script src="https://s3.tradingview.com/tv.js"></script><script>new TradingView.widget({"width":"100%","height":400,"symbol":"OANDA:XAUUSD","interval":"15","timezone":"Africa/Nairobi","theme":"dark","style":"1","locale":"en","enable_publishing":false,"container_id":"tradingview_chart"});</script></div></div>
+
+<div class="box"><h2>🎯 Today's Plan</h2><p>Wait for London Session. Buy only above support. Sell only below resistance.</p><p style="color:#00FF88;font-weight:bold">Risk: 1% per trade. No revenge trading.</p></div>
+<a class="btn" href="https://wa.me/254707675299?text=Hi%20AJ%2C%20I%20want%20to%20join%20your%20Gold%20signals">💬 Chat on WhatsApp - 0707 675 299</a><br>
 <a class="btn btn-gold" href="https://wa.me/254707675299?text=Hi%20AJ%2C%20I%20want%20VIP%20signals">🔥 Join VIP Signals</a>
-<p>📞 Call / WhatsApp: +254 707 675 299</p>
-<p class="footer">© 2026 AJTrades | Nairobi, Kenya | Trade With Discipline</p>
+<p>© 2026 AJTrades | 🐂 Bull Power | 🐻 Bear Control</p>
 </body>
 </html>
