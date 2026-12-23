@@ -1,35 +1,70 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>AJTrades - XAUUSD Gold</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJTrades - Gold Trading</title>
 <style>
-body { background:url('background.jpg') no-repeat center center fixed; background-size:cover; color:white; font-family:Arial; text-align:center; padding:15px; margin:0; }
-.overlay { background:rgba(0,0,0,0.65); min-height:100vh; padding:15px; }
-h1 { color:#FFD700; font-size:46px; margin-bottom:5px; text-shadow:0 0 20px #000, 0 0 15px #FFD700; }
-h2 { color:#FFD700; }
-.logo { width:170px; height:170px; border-radius:50%; border:5px solid #FFD700; object-fit:cover; box-shadow:0 0 30px #FFD700; margin-top:10px; }
-.box { background:rgba(0,0,0,0.85); padding:20px; border-radius:15px; margin:15px auto; max-width:600px; border:1px solid #FFD700; }
-.live { color:#00FF88; font-weight:bold; background:#002b1a; padding:8px 15px; border-radius:20px; display:inline-block; }
-.btn { display:inline-block; background:#25D366; color:white; padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:18px; margin:10px; }
-.btn-gold { background:#FFD700; color:black; }
-.chart { background:white; border-radius:15px; overflow:hidden; margin:15px auto; max-width:700px; border:2px solid #FFD700; }
-.phone { font-size:19px; font-weight:bold; color:#FFD700; background:rgba(0,0,0,0.8); padding:10px 20px; border-radius:10px; display:inline-block; }
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+  body { background:#eef2f5; color:#0a1931; }
+  .topbar { background:white; display:flex; align-items:center; justify-content:space-between; padding:12px 16px; position:sticky; top:0; }
+  .topbar img { width:42px; height:42px; border-radius:50%; object-fit:cover; }
+  .logo-text { font-weight:800; font-size:18px; margin-left:8px; }
+  .logo-left { display:flex; align-items:center; }
+  .signup { background:#1e7bff; color:white; border:none; padding:9px 18px; border-radius:20px; font-weight:bold; font-size:14px; }
+  .menu { font-size:22px; margin-right:12px; }
+  .hero { padding:22px 18px; }
+  .hero h1 { font-size:38px; line-height:1.1; font-weight:900; color:#0a1931; }
+  .stats { display:flex; gap:30px; margin:18px 0; }
+  .stats b { font-size:32px; display:block; }
+  .stats span { font-size:14px; color:#333; }
+  .hero p { font-size:16px; line-height:1.6; color:#444; margin-bottom:14px; }
+  .search-box { background:white; display:flex; padding:6px; border-radius:30px; margin-top:16px; box-shadow:0 2px 10px rgba(0,0,0,0.08); }
+  .search-box input { flex:1; border:none; outline:none; padding:12px; font-size:15px; border-radius:30px; }
+  .search-box button { background:#1e7bff; color:white; border:none; padding:12px 22px; border-radius:25px; font-weight:bold; }
+  .card { background:white; margin:18px; padding:20px; border-radius:16px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+  .card h2 { font-size:22px; margin-bottom:12px; }
+  .step { display:flex; gap:12px; margin:12px 0; align-items:center; }
+  .num { background:#1e7bff; color:white; width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; }
 </style>
 </head>
 <body>
-<div class="overlay">
-<img class="logo" src="WhatsApp Image 2026-12-23 at 10.09.10.jpeg" alt="AJTrades">
-<h1>AJTrades</h1>
-<p>✨ Premium Gold Trader | XAUUSD | Nairobi, Kenya ✨</p>
-<p class="phone">📱 WhatsApp: +254 707 675 299</p><br><br>
-<span class="live">● LIVE NOW - London & New York Session</span>
-<div class="box"><h2>📈 Live Gold Chart - XAUUSD</h2><p>Watch the chart, wait for my setup. Bull vs Bear - who wins today?</p></div>
-<div class="chart"><div class="tradingview-widget-container"><div id="tradingview_chart"></div><script src="https://s3.tradingview.com/tv.js"></script><script>new TradingView.widget({"width":"100%","height":400,"symbol":"OANDA:XAUUSD","interval":"15","timezone":"Africa/Nairobi","theme":"dark","style":"1","locale":"en","enable_publishing":false,"container_id":"tradingview_chart"});</script></div></div>
-<div class="box"><h2>🎯 Today's Plan</h2><p>🐂 Bulls want UP. 🐻 Bears want DOWN. I follow the chart, not emotions.</p><p style="color:#00FF88;font-weight:bold">Risk: 1% per trade. No revenge trading. Discipline = Profit.</p></div>
-<a class="btn" href="https://wa.me/254707675299?text=Hi%20AJ%2C%20I%20want%20to%20join%20your%20Gold%20signals">💬 Chat on WhatsApp - 0707 675 299</a><br>
-<a class="btn btn-gold" href="https://wa.me/254707675299?text=Hi%20AJ%2C%20I%20want%20VIP%20signals">🔥 Join VIP Signals</a>
-<p>© 2026 AJTrades | Trade • Analyze • Profit</p>
+
+<div class="topbar">
+  <div class="logo-left">
+    <img src="background.jpg">
+    <span class="logo-text">AJTrades</span>
+  </div>
+  <div>
+    <span class="menu">☰</span>
+    <a href="https://register.hfm.com/ke/en/new-live-account?raf_id=R149461" style="text-decoration:none;"><button class="signup">Join Now</button></a>
+  </div>
 </div>
+
+<div class="hero">
+  <h1>Trade Gold<br>With AJTrades</h1>
+  <div class="stats">
+    <div><b>120+</b><span>signals sent</span></div>
+    <div><b>85%</b><span>win rate</span></div>
+    <div><b>0</b><span>fees to join</span></div>
+  </div>
+  <p>AJTrades helps you trade XAUUSD (Gold) with clear signals, smart risk management, and daily market breakdowns. No hype - just clean setups, entry, stop loss and take profit.</p>
+  <p>Join our community and learn how to trade Gold like a professional, step by step.</p>
+  <div class="search-box">
+    <input type="text" placeholder="Search signals, Gold, XAUUSD...">
+    <button>Search</button>
+  </div>
+</div>
+
+<div class="card">
+  <h2>How to join</h2>
+  <a href="https://register.hfm.com/ke/en/new-live-account?raf_id=R149461" style="text-decoration:none;">
+    <div style="background:#1e7bff; color:white; text-align:center; padding:14px; border-radius:12px; font-weight:bold; margin-bottom:8px;">Create HFM Account - Start Here</div>
+  </a>
+  <p style="font-size:12px; color:#777; text-align:center; margin-bottom:14px;">Create your account through my link to unlock VIP Gold signals</p>
+  <div class="step"><div class="num">1</div><div>Click Join Now and create your HFM account</div></div>
+  <div class="step"><div class="num">2</div><div>Get daily Gold signals + analysis</div></div>
+  <div class="step"><div class="num">3</div><div>Follow entry, SL & TP - trade with discipline</div></div>
+</div>
+
 </body>
 </html>
